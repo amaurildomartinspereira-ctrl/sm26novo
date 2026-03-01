@@ -1,0 +1,51 @@
+{
+  "LeagueData": [
+    { "ID": 1, "Name": "Brasileirao Serie A 2026", "ImageURL": "link_brasileirao" },
+    { "ID": 2, "Name": "Brasileirao Serie B 2026", "ImageURL": "link_serie_b" },
+    { "ID": 3, "Name": "Copa do Brasil 2026", "ImageURL": "link_cdb" },
+    { "ID": 4, "Name": "Copa Junior 2026", "ImageURL": "link_copinha" },
+    { "ID": 5, "Name": "Campeonato Paulista 2026", "ImageURL": "link_paulista" },
+    { "ID": 6, "Name": "Campeonato Carioca 2026", "ImageURL": "link_carioca" },
+    { "ID": 7, "Name": "Campeonato Mineiro 2026", "ImageURL": "link_mineiro" }
+  ],
+
+  "ClubData": [
+
+    { "ID": 1, "Name": "Flamengo", "ShortName": "FLA", "ImageURL": "logo_fla" },
+    { "ID": 2, "Name": "Palmeiras", "ShortName": "PAL", "ImageURL": "logo_pal" },
+    { "ID": 3, "Name": "Corinthians", "ShortName": "COR", "ImageURL": "logo_cor" },
+    { "ID": 4, "Name": "Sao Paulo", "ShortName": "SAO", "ImageURL": "logo_sp" },
+    { "ID": 5, "Name": "Santos", "ShortName": "SAN", "ImageURL": "logo_san" },
+    { "ID": 6, "Name": "Cruzeiro", "ShortName": "CRU", "ImageURL": "logo_cru" },
+    { "ID": 7, "Name": "Atletico Mineiro", "ShortName": "CAM", "ImageURL": "logo_cam" },
+    { "ID": 8, "Name": "Gremio", "ShortName": "GRE", "ImageURL": "logo_gre" },
+    { "ID": 9, "Name": "Internacional", "ShortName": "INT", "ImageURL": "logo_int" },
+    { "ID": 10, "Name": "Bahia", "ShortName": "BAH", "ImageURL": "logo_bah" },
+    { "ID": 11, "Name": "Vasco", "ShortName": "VAS", "ImageURL": "logo_vas" },
+    { "ID": 12, "Name": "Botafogo", "ShortName": "BOT", "ImageURL": "logo_bot" },
+    { "ID": 13, "Name": "Fluminense", "ShortName": "FLU", "ImageURL": "logo_flu" },
+    { "ID": 14, "Name": "Red Bull Bragantino", "ShortName": "RBB", "ImageURL": "logo_rbb" },
+    { "ID": 15, "Name": "Goias", "ShortName": "GOI", "ImageURL": "logo_goi" },
+    { "ID": 16, "Name": "America MG", "ShortName": "AMG", "ImageURL": "logo_amg" },
+    { "ID": 17, "Name": "Remo", "ShortName": "REM", "ImageURL": "logo_rem" },
+    { "ID": 18, "Name": "Coritiba", "ShortName": "CFC", "ImageURL": "logo_cfc" },
+    { "ID": 19, "Name": "Athletico Paranaense", "ShortName": "CAP", "ImageURL": "logo_cap" },
+    { "ID": 20, "Name": "Chapecoense", "ShortName": "CHA", "ImageURL": "logo_cha" },
+
+    { "ID": 21, "Name": "Fortaleza", "ShortName": "FOR", "ImageURL": "logo_for" },
+    { "ID": 22, "Name": "Sport", "ShortName": "SPO", "ImageURL": "logo_spo" },
+    { "ID": 23, "Name": "Ceara", "ShortName": "CEA", "ImageURL": "logo_cea" },
+    { "ID": 24, "Name": "Juventude", "ShortName": "JUV", "ImageURL": "logo_juv" }
+  ],
+
+  "PlayerData": [
+
+    { "ID": 1001, "Forename": "Rony", "Surname": "", "ImageURL": "img_rony" },
+    { "ID": 1002, "Forename": "Gerson", "Surname": "", "ImageURL": "img_gerson" },
+    { "ID": 1003, "Forename": "Pedro", "Surname": "", "ImageURL": "img_pedro" },
+    { "ID": 1004, "Forename": "Arrascaeta", "Surname": "", "ImageURL": "img_arrascaeta" },
+    { "ID": 1005, "Forename": "Marcos", "Surname": "Leonardo", "ImageURL": "img_ml" },
+    { "ID": 1006, "Forename": "Rossi", "Surname": "", "ImageURL": "img_rossi" }
+
+  ]
+}
